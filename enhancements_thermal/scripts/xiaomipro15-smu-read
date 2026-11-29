@@ -1,0 +1,9 @@
+#!/bin/zsh
+set -euo pipefail
+PY_MOD_DIR="/usr/local/share/xiaomipro15/python"
+for p in /usr/bin/python3 /usr/local/bin/python3 /opt/homebrew/bin/python3; do
+  if [[ -x "$p" ]] && "$p" -V >/dev/null 2>&1; then
+    exec /usr/bin/env PYTHONPATH="$PY_MOD_DIR" "$p" -m zenmaster --table --json
+  fi
+done
+exit 1

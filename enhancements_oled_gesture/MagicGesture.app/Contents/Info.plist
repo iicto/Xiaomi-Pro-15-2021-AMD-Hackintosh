@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>MagicGesture</string>
+    <key>CFBundleDisplayName</key>
+    <string>妙控手势</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.yy.MagicGesture</string>
+    <key>CFBundleVersion</key>
+    <string>1.0.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleExecutable</key>
+    <string>MagicGesture</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>LSMinimumSystemVersion</key>
+    <string>11.0</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>妙控手势需要发送快捷键以实现窗口与应用切换。</string>
+    <key>NSSystemAdministrationUsageDescription</key>
+    <string>妙控手势需要辅助功能权限以监听触控板并智能管理窗口。</string>
+</dict>
+</plist>
