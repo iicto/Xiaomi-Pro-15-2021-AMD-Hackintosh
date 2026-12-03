@@ -38,7 +38,7 @@ run_priv() {
 
 if [[ "$mode" == "auto" ]]; then
   printf 'auto\n' > "$MODE_FILE"
-  printf 'auto\n' > "$STATE_FILE"
+  printf 'autoscale\n' > "$STATE_FILE"
   run_priv /usr/bin/pkill -HUP -x ryzenadj-autoscale >/dev/null 2>&1 || true
   exit 0
 fi

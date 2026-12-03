@@ -76,9 +76,10 @@ typedef struct {
 } CpuSample;
 
 // 针对小米 Pro 15 (R7 5800H Cezanne) 精调的四级插电 / 电池矩阵（含分级 STT 表面温度墙）
+// 插电状态下默认开启 max_perf 释放 SMU 快速升频响应（避免 --power-saving 拖慢 3.5K WindowServer/iGPU 帧率），温度与功耗仍由 56°C/65°C 墙严格控制
 static const TierProfile kAcProfiles[4] = {
-    {"auto-ac-idle",   false, 56, 37, 12000, 16000, 12000, 12000, 30000, 55000},
-    {"auto-ac-medium", false, 63, 41, 18000, 24000, 18000, 18000, 38000, 65000},
+    {"auto-ac-idle",   true,  56, 37, 12000, 16000, 12000, 12000, 30000, 55000},
+    {"auto-ac-medium", true,  65, 41, 20000, 26000, 20000, 20000, 40000, 68000},
     {"auto-ac-high",   true,  76, 45, 26000, 32000, 25000, 25000, 46000, 75000},
     {"auto-ac-turbo",  true,  85, 49, 32000, 40000, 32000, 30000, 52000, 82000},
 };

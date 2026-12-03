@@ -1,0 +1,12 @@
+.DS_Store
+._*
+*.bak*
+*.orig
+*.rej
+*.log
+.compile.log
+enhancements_fingerprint/**/*.o
+enhancements_fingerprint/**/*.dSYM/
+enhancements_fingerprint/**/*.pgm
+enhancements_fingerprint/**/*.tpl
+enhancements_fingerprint/**/*.sparsebundle
